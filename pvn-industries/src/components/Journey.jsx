@@ -27,7 +27,7 @@ const Journey = () => {
             {
               year: '2025',
               title: 'Expansion of Management and Operations',
-              description: <><strong className="highlight-name">Mr. Kadire Vincent Tagore</strong> assumed operational leadership as Managing Director, focusing on strengthening production capacity, improving operational efficiency, and expanding market reach.</>,
+              description: <><strong className="highlight-name">Mr. Kadire Vincent Tagore</strong> assumed operational leadership as CEO, focusing on strengthening production capacity, improving operational efficiency, and expanding market reach.</>,
             },
             {
               year: 'Present',
