@@ -11,7 +11,6 @@
   --light: #eaf3ff;
   --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
   --radius: 12px;
-  --hero-bg: url("hero/warehouse.jpg");
 }
 
 * {

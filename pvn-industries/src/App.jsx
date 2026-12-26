@@ -3,6 +3,7 @@ import { Link } from "react-scroll";
 import "./App.css";
 import Menu from "lucide-react/dist/esm/icons/menu";
 import X from "lucide-react/dist/esm/icons/x";
+import Package from "lucide-react/dist/esm/icons/package";
 
 import Hero from "./components/Hero";
 import Journey from "./components/Journey";

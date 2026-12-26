@@ -128,10 +128,9 @@ const Contact = () => {
                 <label htmlFor="product">Product of Interest</label>
                 <select id="product" name="product">
                   <option>Curd Buckets (General)</option>
-                  <option>1kg Bucket</option>
-                  <option>2kg Bucket</option>
-                  <option>5kg Bucket</option>
-                  <option>10kg Bucket</option>
+                  <option>5L Curd Bucket</option>
+                  <option>10L Curd Bucket</option>
+                  <option>20L Curd Bucket</option>
                   <option>Other/Custom</option>
                 </select>
               </div>
