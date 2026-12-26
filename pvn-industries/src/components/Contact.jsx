@@ -56,7 +56,7 @@ const ContactInfo = () => (
       </div>
       <div className="map-actions">
         <a
-          href="https://maps.app.goo.gl/MK4KoqRQ7WdEZB6f8"
+          href="https://www.google.com/maps/search/?api=1&query=PVN%20Industries%2C%20Mankhal%20Plastic%20Park%2C%20Thummaluru%2C%20Maheshwaram%2C%20Telangana%20501359"
           target="_blank"
           rel="noopener noreferrer"
           className="btn secondary"
